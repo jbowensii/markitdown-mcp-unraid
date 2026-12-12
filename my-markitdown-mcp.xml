@@ -4,12 +4,12 @@
   <Repository>ghcr.io/jbowensii/markitdown-mcp-unraid:latest</Repository>
   <Registry>https://ghcr.io/jbowensii/markitdown-mcp-unraid</Registry>
   <Network>dockernet</Network>
-  <MyIP>10.47.40.75</MyIP>
+  <MyIP>10.47.40.132</MyIP>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
   <Support>https://github.com/jbowensii/markitdown-mcp-unraid/issues</Support>
   <Project>https://github.com/jbowensii/markitdown-mcp-unraid</Project>
-  <Overview>Microsoft MarkItDown MCP server. Converts documents (PDF, Word, Excel, PowerPoint, images, audio, HTML, etc.) to Markdown, served over streamable HTTP on port 3001 for Paperless-ngx and Hindsight document ingestion on Tower04. Endpoints: http://10.47.40.75:3001/mcp (streamable HTTP) and /sse (server-sent events). Fixed dockernet IP 10.47.40.75 so sibling Tower04 containers can reach it on the macvlan L2. SECURITY: this server has NO authentication and its convert_to_markdown tool can read any file the container user can reach and fetch any network URL. Keep it LAN-internal; never place it behind Nginx Proxy Manager or expose it publicly. No host mounts by default (callers pass http:/https:/data: URIs); add a read-only bind mount only if file: URI access is genuinely required.</Overview>
+  <Overview>Microsoft MarkItDown MCP server. Converts documents (PDF, Word, Excel, PowerPoint, images, audio, HTML, etc.) to Markdown, served over streamable HTTP on port 3001 for Paperless-ngx and Hindsight document ingestion on Tower04. Endpoints: http://10.47.40.132:3001/mcp (streamable HTTP) and /sse (server-sent events). Fixed dockernet IP 10.47.40.132 so sibling Tower04 containers can reach it on the macvlan L2. SECURITY: this server has NO authentication and its convert_to_markdown tool can read any file the container user can reach and fetch any network URL. Keep it LAN-internal; never place it behind Nginx Proxy Manager or expose it publicly. No host mounts by default (callers pass http:/https:/data: URIs); add a read-only bind mount only if file: URI access is genuinely required.</Overview>
   <Category>Tools: Productivity:</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/jbowensii/unraid-templates/main/my-markitdown-mcp.xml</TemplateURL>
